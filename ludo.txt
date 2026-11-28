@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ludo Board</title>
+    <style>
+        body{
+            box-sizing: border-box;
+        }
+        #outer {
+            height: 1003px;
+            width: 1000px;
+            border: 2px solid black;
+            margin: 100px auto;
+            box-sizing: border-box;
+        }
+
+        .one {
+            height: 400px;
+            width: 1000px;
+            background-color: blue;
+            display: flex;
+        }
+
+        .two {
+            height: 200px;
+            width: 1000px;
+            display: flex;
+        }
+
+        .three {
+            height: 400px;
+            width: 1000px;
+            background-color: blue;
+            display: flex;
+        }
+
+        .one1 {
+            height: 400px;
+            width: 400px;
+        }
+
+        .one2 {
+            height: 400px;
+            width: 200px;
+            background-color: white;
+            display: flex;
+        }
+
+        .one3 {
+            height: 400px;
+            width: 400px;
+            background-color: red;
+        }
+
+        .two1 {
+            height: 200px;
+            width: 400px;
+        }
+
+        .two2 {
+            height: 200px;
+            width: 200px;
+            background-color: blueviolet;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .two3 {
+            height: 200px;
+            width: 400px;
+        }
+
+        .three1 {
+            background-color: yellow;
+            height: 400px;
+            width: 400px;
+        }
+
+        .three2 {
+            height: 400px;
+            width: 200px;
+            background-color: white;
+            display: flex;
+        }
+
+        .three3 {
+            background-color: green;
+            height: 400px;
+            width: 400px;
+        }
+        .main{
+            height: 300px;
+            width: 300px;
+            background-color: white;
+            margin: 50px;
+            border: 2px solid black;
+        }
+        .row{
+            display: flex; 
+        }
+        .col{
+            height: 60px;
+            width: 60px;
+            border: 2px groove black;
+            margin: 40px;
+            margin-top: 44px;
+            border-radius: 5px;
+        }
+        .cols{
+            height: 64.5px;
+            width: 64.5px;
+            border: 1px solid black;
+        }
+        .mid{
+            display: flex;
+        }
+        .box{
+            height: 64.5px;
+            width: 68px;
+            border: 1px solid black;
+        }
+        .triangle{
+            height: 200px;
+            width: 200px;
+            position: absolute;
+            }
+        .top{
+            transform: rotate(45deg);
+            background-color: red;
+            transform-origin: top right;
+            bottom: 40px;
+            left: 40px;
+        }  
+        .left{
+            transform: rotate(-45deg);
+            background-color: blue;
+            transform-origin: bottom left;
+            top: 40px;
+            right: 40px;
+        }
+        .bottom{
+            transform: rotate(45deg);
+            background-color: yellow;
+            transform-origin: bottom left;
+            right: 40px;
+            top: 40px;
+        }
+        .right{
+            transform: rotate(45deg);
+            background-color: green;
+            transform-origin: bottom right;
+            left: 40px;
+            top: 40px;
+        }
+        
+    </style>
+</head>
+
+<body>
+    <div id="outer">
+
+        <div class="one">
+            <div class="one1">
+                <div class="main">
+                    <div class="row">
+                        <div class="col" style="background-color: blue;"></div>
+                        <div class="col" style="background-color: blue;"></div>
+                    </div>
+                    <div class="row">
+                        <div class="col" style="background-color: blue;"></div>
+                        <div class="col" style="background-color: blue;"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="one2">
+                <div class="rows">
+                    <div class="cols"></div>
+                    <div class="cols"></div>
+                    <div class="cols"style="display: flex; font-size: 30px; justify-content: center; align-items: center;">🌟</div>
+                    <div class="cols"></div>
+                    <div class="cols"></div>
+                    <div class="cols"></div>
+                </div>
+                <div class="rows">
+                    <div class="cols"></div>
+                    <div class="cols" style="background-color: red;"></div>
+                    <div class="cols" style="background-color: red;"></div>
+                    <div class="cols" style="background-color: red;"></div>
+                    <div class="cols" style="background-color: red;"></div>
+                    <div class="cols" style="background-color: red;"></div>
+                </div>
+                <div class="rows">
+                    <div class="cols"></div>
+                    <div class="cols" style="background-color: red;  display: flex; font-size: 30px; justify-content: center; align-items: center;">🌟</div>
+                    <div class="cols"></div>
+                    <div class="cols"></div>
+                    <div class="cols"></div>
+                    <div class="cols"></div>
+                </div>
+            </div>
+            <div class="one3">
+                <div class="main">
+                    <div class="row">
+                        <div class="col" style="background-color: red;"></div>
+                        <div class="col" style="background-color: red;"></div>
+                    </div>
+                    <div class="row">
+                        <div class="col" style="background-color: red;"></div>
+                        <div class="col" style="background-color: red;"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="two">
+            <div class="two1">
+                <div class="mid">
+                    <div class="box"></div>
+                    <div class="box" style="background-color: blue;  display: flex; font-size: 30px; justify-content: center; align-items: center;">🌟</div>
+                    <div class="box"></div>
+                    <div class="box"></div>
+                    <div class="box"></div>
+                    <div class="box"></div>
+                </div>
+                <div class="mid">
+                    <div class="box"></div>
+                    <div class="box" style="background-color: blue;"></div>
+                    <div class="box" style="background-color: blue;"></div>
+                    <div class="box" style="background-color: blue;"></div>
+                    <div class="box" style="background-color: blue;"></div>
+                    <div class="box" style="background-color: blue;"></div>
+                </div>
+                <div class="mid">
+                    <div class="box"></div>
+                    <div class="box"></div>
+                    <div class="box"style="display: flex; font-size: 30px; justify-content: center; align-items: center;">🌟</div>
+                    <div class="box"></div>
+                    <div class="box"></div>
+                    <div class="box"></div>
+                </div>
+            </div>
+            <div class="two2">
+                <div class="top triangle">dggg</div>
+                <div class="bottom triangle"></div>
+                <div class="right triangle"></div>
+                <div class="left triangle"></div>
+
+            </div>
+            <div class="two3">
+                <div class="mid">
+                    <div class="box"></div>
+                    <div class="box"></div>
+                    <div class="box"></div>
+                    <div class="box"style="display: flex; font-size: 30px; justify-content: center; align-items: center;">🌟</div>
+                    <div class="box"></div>
+                    <div class="box"></div>
+                </div>
+                <div class="mid">
+                    <div class="box" style="background-color: green;"></div>
+                    <div class="box" style="background-color: green;"></div>
+                    <div class="box" style="background-color: green;"></div>
+                    <div class="box" style="background-color: green;"></div>
+                    <div class="box" style="background-color: green;"></div>
+                    <div class="box"></div>
+                </div>
+                <div class="mid">
+                    <div class="box"></div>
+                    <div class="box"></div>
+                    <div class="box"></div>
+                    <div class="box"></div>
+                    <div class="box" style="background-color: green;  display: flex; font-size: 30px; justify-content: center; align-items: center;">🌟 </div>
+                    <div class="box" ></div>
+                </div>
+            </div>
+        </div>
+        <div class="three">
+            <div class="three1">
+                <div class="main">
+                    <div class="row">
+                        <div class="col" style="background-color: yellow;"></div>
+                        <div class="col" style="background-color: yellow;"></div>
+                    </div>
+                    <div class="row">
+                        <div class="col" style="background-color: yellow;"></div>
+                        <div class="col" style="background-color: yellow;"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="three2">
+                <div class="rows">
+                    <div class="cols"></div>
+                    <div class="cols"></div>
+                    <div class="cols"></div>
+                    <div class="cols"></div>
+                    <div class="cols" style="background-color: yellow; display: flex; font-size: 30px; justify-content: center; align-items: center;">🌟 </div>
+                    <div class="cols"></div>
+                </div>
+                <div class="rows">
+                    <div class="cols" style="background-color: yellow;"></div>
+                    <div class="cols" style="background-color: yellow;"></div>
+                    <div class="cols" style="background-color: yellow;"></div>
+                    <div class="cols" style="background-color: yellow;"></div>
+                    <div class="cols" style="background-color: yellow;"></div>
+                    <div class="cols"></div>
+                </div>
+                <div class="rows">
+                    <div class="cols"></div>
+                    <div class="cols"></div>
+                    <div class="cols"></div>
+                    <div class="cols"style="display: flex; font-size: 30px; justify-content: center; align-items: center;">🌟</div>
+                    <div class="cols"></div>
+                    <div class="cols"></div>
+                </div>
+            </div>
+            <div class="three3">
+                <div class="main">
+                    <div class="row">
+                        <div class="col" style="background-color: green;"></div>
+                        <div class="col" style="background-color: green;"></div>
+                    </div>
+                    <div class="row">
+                        <div class="col" style="background-color: green;"></div>
+                        <div class="col" style="background-color: green;"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
